@@ -1,0 +1,1 @@
+The v1 of the landmarker.io API had some deficiencies that have been addressed in a revised specification - v2.
