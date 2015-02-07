@@ -1,13 +1,6 @@
-**Note** - *this document describes an update to the landmarker that is not yet implemented. See the following PRs to track implementation*
-
-- https://github.com/menpo/menpo/pull/540
-- https://github.com/menpo/landmarkerio-server/pull/13
-- https://github.com/menpo/landmarker.io/pull/82
-
-
 ## What's happening?
 
-The v1 of the landmarker.io API had some deficiencies that have been addressed in a revised specification - v2.
+The v1 of the landmarker.io API had some deficiencies that have been addressed in a revised specification - v2. v2 of the client and server was rolled out on **7th January 2015**.
 
 ## What's changed?
 
