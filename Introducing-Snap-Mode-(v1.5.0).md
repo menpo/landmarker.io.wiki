@@ -1,4 +1,4 @@
-With the latest version (1.5.0), we introduced a new default behaviour for the landmarker as well as a series of improvements to the interface for selecting and handling groups of landmarks.
+With the latest version (1.5.0), we introduced a new default behaviour for the landmarker we call *Snap Mode* as well as a series of improvements to the interface.
 
 ## Snap mode
 
@@ -35,3 +35,7 @@ Once a set of landmarks has been selected you can drag from any of them as well 
 ## Asset switching
 
 You can now click on the asset id in the top left to be presented with a prompt, you can then enter a valid asset number (from 1 to the number on the right) to directly go to a specific asset.
+
+## New version notifications
+
+As we use caching to make sure your browser doesn't re-download the code needlessly it may happen that the landmarker starts quickly from a cached version while a new version is downloaded in the background. In this case, a top banner will be displayed as soon as the new version is ready and you can reload the landmarker by clicking on the banner.
