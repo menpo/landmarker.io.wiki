@@ -4,7 +4,9 @@ With the latest version (1.5.0), we introduced a new default behaviour for the l
 
 The landmarker is now by default in the new *snap* mode which will select the landmark closest to the mouse and display visual guides to help locate the target.
 
-The currently selected landmark is highlighted in pink and in green in the right sidebar. This selection changes as you move the mouse. In order to lock the current selected landmark, hold the `ctrl` key while moving your mouse: the landmark closest to the mouse will be maintained as long as you keep the key down.
+The currently selected landmark is highlighted in pink in the viewport and in the right sidebar as well. This selection changes as you move the mouse. In order to lock the current selected landmark, hold the `ctrl` key while moving your mouse: the landmark closest to the mouse will be maintained as long as you keep the key down.
+
+![Snap mode in action](http://i.imgur.com/zxHyVLV.gif)
 
 Once a landmark is selected this way, (left) clicking anywhere will move it to the specified location. This also applies to clicking on the landmark which will nudge it (instead of deselecting as before).
 
@@ -26,6 +28,10 @@ In addition to selecting a group by holding `shift` + dragging the mouse, we hav
 + `shift` + click in the left sidebar will select all landmarks
 + As long as one landmark is selected (this includes the closest to the mouse as introduced by snap mode), you can hit *g* to complete the group(s), this will select all landmarks in groups which already have selected landmarks
 
-`ctrl`/`cmd` + click on a landmark will also start a group selection.
+As it was previously the case, `ctrl`/`cmd` + click on a landmark will also start a group selection and hitting `a` will select all landmarks.
 
-Once a set of landmarks has been selected you can drag from any of them to translate them, as well as use the arrow keys on your keyboard to translate them. You can get out of the group selection by hitting `esc`, `q` or left clicking anywhere that is not a landmark.
+Once a set of landmarks has been selected you can drag from any of them as well as use the arrow keys on your keyboard to translate them. You can get out of the group selection by hitting `esc`, `q` or left clicking anywhere that is not a landmark.
+
+## Asset switching
+
+You can now click on the asset id in the top left to be presented with a prompt, you can then enter a valid asset number (from 1 to the number on the right) to directly go to a specific asset.
