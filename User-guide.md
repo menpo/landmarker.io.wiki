@@ -1,0 +1,108 @@
+# Getting started
+
+**This guide is based on version 2 by anticipation. It hasn't been released yet and as such the dropbox section and landing page is not available. The landmarker server works as advertised and most of the landmarking capabilities are the same**
+
+This guide will explain some concepts about the app and provide a quick tutorial.
+
+## Annotating assets
+
+The landmarker can be used to annotate either 2D assets (images) or 3D assets (meshes).
+
+However, in its current state, it can currently only work in one 2 modes image or mesh and annotate the corresponding type of assets at any one time. (This is a legacy concern we plan to adress).
+
+The annotations are saved as landmark groups (see [this wiki page](https://github.com/menpo/landmarker.io/wiki/Landmarks-specification)) compliant with a given [template](https://github.com/menpo/landmarker.io/wiki/Templates-specification).
+
+### Switching assets and data source
+
+Regardless of the data source, the assets are identifiable by their name (id) or by their index. They are organized into a collection in which you can navigate with the arrow buttons at the bottom of the screen or the `j` and `k` keys.
+
+You can quickly identify this data in the top left of the screen and click on any of these elements to switch asset:
+
+![](http://i.imgur.com/eERY2pm.png)
+
++ Data source (click to logout)
++ Collection name and current mode
++ Asset name
++ Asset index
+
+If they appear greyed out, there is no possibility to change them (for example a one item collection will not allow changing the asset)
+
+### Annotating
+
+_Video demonstrating everything to come soon_
+
+Once logged in and working on an asset, landmarking is pretty straightforward:
+
++ Right click to insert a landmark if there exists an unset landmark
++ Left click to move the closest landmark (hold ctrl to lock to selected landmark)
++ Click and drag to move a landmark
++ Shift click + drag allows you to select a group of landmark that you can move by dragging them or using the arrow keys
++ Hold left click to rotate a mesh
++ Hold right click to translate the mesh or the image (left click as well for images)
+
+#### View options
+
+![](http://i.imgur.com/VVFVYd0.png)
+
+Some view options are available in the bottom left corner of the screen to hide/show the texture of the mesh and the links between connected landmarks.
+
+The `snap` setting will disable the auto selection of closest landmark as well as the visual feedback. This is useful in cases with densely packed landmarks where click and drag can be more precise.
+
+The slider controls the size of the landmarks relative to the asset's dimensions. You can also update this in increments by hitting `+` or `-`.
+
+#### Landmark sidebar
+
+The sidebar in the bottom right of the screen mirrors what is happening on the screen. Landmarks in blue are existing landmarks, they are highlighted in purple once selected (by hovering near them or clicking them with snap disabled). Empty landmarks or in clear grey and the next one to be inserted is highlighted in orange. You can click on any empty landmark to set it to be inserted next, otherwise the default logic is to take the first available one from the top.
+
+The top bar has undo / redo buttons on the left and the current template name on the right. You can click on the template name to change the template if applicable.
+
+The save button, gives you the ability to save landmarks **remotely** and displays a red dot if there are any unsaved changes.
+
+The download button will generate a json file of the current landmarks and initiate a download (on older browsers and Safari this will open a new tab/window with the json content).
+
+If the current asset is not the first one in the collection, a `LOAD PREVIOUS` button is available, this will fetch the landmarks from the previous asset to replace the current set with. This is a destructive operation and can be undone, however for added security it will not save afterwards.
+
+#### Autosave behaviour
+
+If the autosave switch is on (it is by default), anytime you leave an asset, the changes will be saved (you should see a notification in the center of the screen). This currently applies to navigating with `j/k`, the pager at the bottom or changing asset manually by clicking on the index or name.
+
+If it is off, it will not be possible to leave an asset with unsaved changes, a confirmation modal will be displayed allowing to leave or go back and save. This adds security if you want to ensure that saving changes remotely is a conscious operation.
+
+#### Keyboard shortcuts
+
+A list of keyboard shortcuts is available by clicking the help button in the bottom right corner of the screen or hitting `?`. The main ones to be aware of are:
+
+| Key | Action |
+| --- | ------ |
+| j / k | go to the next / previous asset |
+| a | select all landmarks |
+| q / ESC | deselect landmarks if applicable |
+| g | select all landmarks in a group with already selected landmarks |
+| d | delete all selected landmarks |
+| ctrl + s | save current landmark |
+| z / y | undo / redo last operation |
+| r | reset camera to it's default position |
+
+## Data sources
+
+The landmarker currently supports 2 data sources: Dropbox and the original custom landmarker server. On first visit, you'll see this landing page:
+
+![](http://i.imgur.com/FhRlSOH.png)
+
+### The landmarker server
+
+See the [landmarker-server](https://github.com/menpo/landmarkerio-server) repo for info about running your own server.
+
+You can access a server by clicking on the second button and entering a url in the subsequent prompt, or directly using the url query string:
+
+`https://www.landmarker.io?server=SERVERURL&t=TEMPLATENAME&c=COLLECTIONNAME&i=ASSETINDEX`
+
+Apart the `server` parameter which needs to be a valid and reachable url, you can specify the template name with `t`, collection name with `c` and asset index with `i` on load. If they are not specified or invalid (as in not present in the server's data), the landmarker will pick the first available item.
+
+The mode is fetched automatically from the server.
+
+The server will load templates by itself by generating empty landmark groups compliant with the selected template if none is present. As such it is not possible to specify custom template when working from the server.
+
+### Dropbox
+
+_TO DO with screenshots_
