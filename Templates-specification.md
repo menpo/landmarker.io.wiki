@@ -24,6 +24,16 @@ _`json` files following the same structure are also valid templates for the land
 
 As landmarks files contain all the information necessary, the landmarker will also accept `ljson` file as templates by inferring the template.
 
+## Script
+
+A cli script is available in `meta/template`, you can use it as such:
+
+```.bash
+./meta/template convert asset01.ljson dummy_template.yaml
+```
+
+to convert an `ljson` file into a valid `yaml` template. Read the top comment in the script file for more detailed usage information.
+
 ## Examples
 
 A minimal template with no groups:
