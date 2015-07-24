@@ -24,8 +24,6 @@ _`json` files following the same structure are also valid templates for the land
 
 As landmarks files contain all the information necessary, the landmarker will also accept `ljson` file as templates by inferring the template.
 
-## Script
-
 A cli script is available in `meta/template`, you can use it as such:
 
 ```.bash
