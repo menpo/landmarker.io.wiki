@@ -105,4 +105,18 @@ The server will load templates by itself by generating empty landmark groups com
 
 ### Dropbox
 
-_TO DO with screenshots_
+If you selected dropbox from the landing page, you'll be presented with a filepicker like this one:
+
+![](http://i.imgur.com/VAbnSYh.png)
+
+Select the type of assets you want to load (images / meshes), as well as the folder - you can can navigate down the true to check the content of the folder. Note that all assets of the selected types will be loaded.
+
+Once this is done, one of the default templates will have been selected for you, you can change this template and / or import one from dropbox by clicking on the template name in the right sidebar and then on the `+` button. To avoid collisions, importing a template with the same name as one which already exits will import it with as `[name]-1` and so on, so you can work with different versions of a template.
+
+Landmarks will be saved in the same folder under a `landmarks` folder with the scheme `[asset-name]_[template-name].ljson`
+
+### Note on security
+
+The main application runs on a secure connection at [https://www.landmarker.io](https://www.landmarker.io), on this version we disallow using a non secure server in this mode due to the mixed content security concerns (see [this article](https://developer.mozilla.org/en/docs/Security/MixedContent) from Mozilla or [this one](http://www.howtogeek.com/181911/htg-explains-what-exactly-is-a-mixed-content-warning/) from How To Geek for more information).
+
+As a result it is not possible to use a local server from this connection, however another version is deployed on a regular http connection at [http://insecure.landmarker.io/](http://insecure.landmarker.io/) which will allow it. This version will however not allow you to connect to dropbox which is only possible on the https version. You can use [ngrok](https://ngrok.com/) in order to expose a local server behind https.
