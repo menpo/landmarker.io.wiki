@@ -1,5 +1,5 @@
 ## Specifications
-- [LJSON-landmark-file-specification](https://github.com/menpo/landmarker.io/wiki/LJSON-landmark-file-specification)
+- [LJSON landmark file specification](https://github.com/menpo/landmarker.io/wiki/LJSON-landmark-file-specification)
 
 ## Landmarker.io Enhancement Proposals (LEOs)
 
