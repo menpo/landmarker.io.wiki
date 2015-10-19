@@ -1,3 +1,7 @@
+# Landmarker.io Wiki
+
+Welcome to the Landmarker.io wiki. If you are new to landmarker.io, check out the [user guide](https://github.com/menpo/landmarker.io/wiki/User-guide) to quickly get started with how to use the tool.
+
 ## Specifications
 - [LJSON landmark file specification](https://github.com/menpo/landmarker.io/wiki/LJSON-landmark-file-specification)
 - [Template specification](https://github.com/menpo/landmarker.io/wiki/Template-specification)
