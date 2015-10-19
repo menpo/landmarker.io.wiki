@@ -1,5 +1,3 @@
-# Landmarker.io Wiki
-
 Welcome to the Landmarker.io wiki. If you are new to landmarker.io, check out the [user guide](https://github.com/menpo/landmarker.io/wiki/User-guide) to quickly get started with how to use the tool.
 
 ## Specifications
