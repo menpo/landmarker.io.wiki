@@ -1,8 +1,6 @@
 # Getting started
 
-**This guide is based on version 2 by anticipation. It hasn't been released yet and as such the dropbox section and landing page is not available. The landmarker server works as advertised and most of the landmarking capabilities are the same**
-
-This guide will explain some concepts about the app and provide a quick tutorial.
+This guide explains some concepts about the landmarker.io web app and provides a quick tutorial.
 
 ## Annotating assets
 
