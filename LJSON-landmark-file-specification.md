@@ -1,4 +1,4 @@
-Landmarks are loaded and saved as `.ljson` files, as understood by the [menpo](https://github.com/menpo/menpo) python library. The format is currently at the second version and the landmarker will be updated to use the latest version.
+Landmarks are loaded and saved as `.ljson` files, as understood by the [menpo](https://github.com/menpo/menpo) python library. The current version of the format is `v2`.
 
 You can see an example in the demo data for the landmarker ([https://github.com/menpo/landmarker.io/blob/master/api/v2/landmarks/james/ibug68.json](https://github.com/menpo/landmarker.io/blob/master/api/v2/landmarks/james/ibug68.json)).
 
