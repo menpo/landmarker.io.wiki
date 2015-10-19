@@ -1,3 +1,6 @@
+## Specifications
+- [LJSON-landmark-file-specification](https://github.com/menpo/landmarker.io/wiki/LJSON-landmark-file-specification)
+
 ## Landmarker.io Enhancement Proposals (LEOs)
 
 Large future development ideas for landmarker.io are first developed as a Landmarker.io Enhancement Proposal (LEO). A LEO is a short document arguing the pros and cons of a new direction for the landmarker.
