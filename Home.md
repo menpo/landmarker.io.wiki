@@ -15,3 +15,4 @@ Large future development ideas for landmarker.io are first developed as a Landma
 
 
 - [LEP 001: LJSON v3](https://github.com/menpo/landmarker.io/wiki/LEP-0001:-LJSON-v3)
+- [LEP 002: JWT Authentication](https://github.com/menpo/landmarker.io/wiki/LEP-0002:-Move-to-JSON-Web-Token-(JWT)-for-Authentication)
