@@ -11,7 +11,7 @@ You can see specifications for both file formats here:
 
 ## Landmarker.io Enhancement Proposals (LEPs)
 
-Large future development ideas for landmarker.io are first developed as a Landmarker.io Enhancement Proposal (LEO). A LEO is a short document arguing the pros and cons of a new direction for the landmarker.
+Large future development ideas for landmarker.io are first developed as a Landmarker.io Enhancement Proposal (LEP). A LEP is a short document arguing the pros and cons of a new direction for the landmarker.
 
 
 - [LEP 001: LJSON v3](https://github.com/menpo/landmarker.io/wiki/LEP-0001:-LJSON-v3)
