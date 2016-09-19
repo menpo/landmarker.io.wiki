@@ -111,7 +111,7 @@ Select the type of assets you want to load (images / meshes), as well as the fol
 
 Once this is done, one of the default templates will have been selected for you, you can change this template and / or import one from dropbox by clicking on the template name in the right sidebar and then on the `+` button. To avoid collisions, importing a template with the same name as one which already exits will import it with as `[name]-1` and so on, so you can work with different versions of a template.
 
-Landmarks will be saved in the same folder under a `landmarks` folder with the scheme `[asset-name]_[template-name].ljson`
+Landmarks will be saved in the same folder under a `landmarks` folder with the scheme `[asset-name]_[template-name].ljson`. You can use this output as a template for loading in your own landmarks.
 
 ### Note on security
 
