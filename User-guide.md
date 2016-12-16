@@ -8,7 +8,7 @@ The landmarker can be used to annotate either 2D assets (images) or 3D assets (m
 
 However, in its current state, it can currently only work in one 2 modes image or mesh and annotate the corresponding type of assets at any one time. (This is a legacy concern we plan to adress).
 
-The annotations are saved as landmark groups (see [this wiki page](https://github.com/menpo/landmarker.io/wiki/Landmarks-specification)) compliant with a given [template](https://github.com/menpo/landmarker.io/wiki/Templates-specification).
+The annotations are saved as landmark groups (see [this wiki page](https://github.com/menpo/landmarker.io/wiki/Landmarks-specification)) compliant with a given [template](https://github.com/menpo/landmarker.io/wiki/Template-specification).
 
 ### Switching assets and data source
 
