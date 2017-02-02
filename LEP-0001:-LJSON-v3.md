@@ -35,7 +35,7 @@ However, as we look to make the landmarker more friendly for non-technical users
 
 Two changes are made:
 
-1. A new `metadata` key is added at the same level as `landmarks` and `labels`. This can contain any JSON data describing the landmarks. A special `visible` key is reserved - if this key is used under `metadata` it is assumed to be a array of numbers of length `n_landmarks` where the i'th number encodes the visability of the ith landmark. Values are `0` or `1`.
+1. A new `metadata` key is added at the same level as `landmarks` and `labels`. This can contain any JSON data describing the landmarks. A special `visible` key is reserved - if this key is used under `metadata` it is assumed to be a array of numbers of length `n_landmarks` where the i'th number encodes the visibility of the ith landmark. Values are `0` or `1`.
 
 2. All of the LSONv2 structure (except for `version`) is placed under a new top-level `groups` object. The `groups` object is a mapping from `labels` to landmark descriptions, each of which is declared exactly as `v2` was, with the addition of the metadata key above.
 
@@ -68,7 +68,7 @@ An example file:
                 }
             ],
             "metadata": {
-                "visibile": [1, 1, 0]
+                "visible": [1, 1, 0]
             }
         },
         "ibug68": {
