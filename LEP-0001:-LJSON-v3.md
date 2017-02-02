@@ -22,4 +22,74 @@ It's fairly common to require multiple annotations on a single asset (bounding b
 
 However, as we look to make the landmarker more friendly for non-technical users, this design decision makes it harder to understand how to use landmarker. It's non-obvious how to position landmark files in Dropbox to have them appear in the landmarker (answer: for `./foo.jpg`, `./landmarks/foo/some_name.ljson`)
 
-*work in progress*
+### Current (v2) specification
+
++  `landmarks` (object)
+   + `points` (array) - the ordered locations of each points on the resource (2d or 3d as long as it consistent). Similar to the list of points in a `pts` file.
+   + `connectivity`: (array) - list of tuples `[a, b]` where `a` and `b` are valid indices for 2 points which should appear connected.
++  `labels` (array of objects) - the `label` field is the name of the group, while the `mask` field is a list of the indices for the points which belong to this group, they do not need to be contiguous.
++  `version` (integer) - for validation.
+
+
+### Proposed (v3) specification
+
+Two changes are made:
+
+1. A new `metadata` key is added at the same level as `landmarks` and `labels`. This can contain any JSON data describing the landmarks. A special `visible` key is reserved - if this key is used under `metadata` it is assumed to be a array of numbers of length `n_landmarks` where the i'th number encodes the visability of the ith landmark. Values are `0` or `1`.
+
+2. All of the LSONv2 structure (except for `version`) is placed under a new top-level `groups` object. The `groups` object is a mapping from `labels` to landmark descriptions, each of which is declared exactly as `v2` was, with the addition of the metadata key above.
+
+An example file:
+
+```JSON
+{
+    "groups": {
+        "bounding_tri": {
+            "landmarks": {
+                "points": [
+                    [3, 4],
+                    [6.6, 7.6],
+                    [2.3, 6.4]
+                ],
+                "connectivity": [
+                    [0, 1],
+                    [1, 2],
+                    [0, 1]
+                ]
+            },
+            "labels": [
+                {
+                    "label": "first_edge",
+                    "mask": [0, 1]
+                },
+                {
+                    "label": "second_edge",
+                    "mask": [1, 2]
+                }
+            ],
+            "metadata": {
+                "visibile": [1, 1, 0]
+            }
+        },
+        "ibug68": {
+            "landmarks": {
+                "points": [
+                    [4.5, 3.6],
+                    [6.6, 7.1],
+                    [15.2, 2.8],
+                    [6.6, 8.6]
+                ]
+            },
+            "labels": [
+                {
+                    "label": "all",
+                    "mask": [0, 1, 2, 3]
+                }
+            ]
+        }
+    },
+    "version": 3
+}
+```
+
+This file contains two landmark sets `"bounding_tri"` and `"ibug68"`. `"bounding_tri"` uses the full supported API - `"ibug68"` is a minimal landmark definition.
